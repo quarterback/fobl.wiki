@@ -1,4 +1,4 @@
-Welcome to the **Finnish Offseason Baseball League **[FOBL] wiki. Here you'll get details about our league, as well as fast-sim and how to participate. As the name indicates, the league is based in Finland. Everyone is fictional. The league begins in with the 1931 season, but play + financials are all
+Welcome to the **Finnish Offseason Baseball League (FOBL)** wiki. Here you'll get details about our league, as well as fast-sim and how to participate. As the name indicates, the league is based in Finland. Everyone is fictional. The league begins in with the 1931 season, but play + financials are all
 
 ## Background
 
