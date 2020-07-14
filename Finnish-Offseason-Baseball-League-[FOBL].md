@@ -7,18 +7,22 @@ FOBL is a fast-sim fictional concept league based in Finland. We began in July 2
 ### Setup [as of July 2020]
 
 EAST [ITA]
-Helsinki
-Joensuu
-Hyvinkää
-Kouvola
-Sotkamo
+***
+
+- Helsinki
+- Joensuu
+- Hyvinkää
+- Kouvola
+- Sotkamo
 
 WEST [LANSI]
-Tampere
-Vimpeli
-Pori
-Lapua
-Seinäjoki 
+***
+
+-Tampere
+-Vimpeli
+-Pori
+-Lapua
+-Seinäjoki 
 
 ## Season schedule
 We play 120-game schedule. The league schedule is broken up into two sims of 60 games, with a third sim for the post-season. During the off-season week, we draft, make trades, and conduct spring training. It roughly works like this:
