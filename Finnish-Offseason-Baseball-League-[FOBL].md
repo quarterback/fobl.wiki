@@ -1,13 +1,13 @@
-Welcome to the Finnish Offseason Baseball League [FOBL] wiki. Here you'll get details about our league, as well as fast-sim and how to participate.
+Welcome to the **Finnish Offseason Baseball League **[FOBL] wiki. Here you'll get details about our league, as well as fast-sim and how to participate. As the name indicates, the league is based in Finland. Everyone is fictional. The league begins in with the 1931 season, but play + financials are all
 
 ## Background
 
 FOBL is a fast-sim fictional concept league based in Finland. We began in July 2020 with 10 teams.
 
 ## Key Links
-[Discord Channel](https://discord.gg/8VwXEXZ)
-[Initial League File](https://discord.com/channels/730294648194728036/730584121398788179/731238966589653125)
-[Owner List](https://discord.com/channels/730294648194728036/730584121398788179/732257060456103988)
+- [Discord Channel](https://discord.gg/8VwXEXZ)
+- [Initial League File](https://discord.com/channels/730294648194728036/730584121398788179/731238966589653125)
+- [Owner List](https://discord.com/channels/730294648194728036/730584121398788179/732257060456103988)
 
 
 ### Setup [as of July 2020]
